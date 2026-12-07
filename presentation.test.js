@@ -14,18 +14,23 @@ function inlineCore(id, name) {
 const show = inlineCore('show-core', 'ShowCore');
 const rumble = inlineCore('rumble-core', 'RumbleCore');
 
-test('the finish car slows before accelerating away, and the pass-by fills the final shot', () => {
-  const { seconds, holdAt } = show.FINISH;
-  assert.equal(seconds, 6.2);
-  assert.equal(show.finishSpeedFactor(0), 1);
-  assert.ok(show.finishSpeedFactor(holdAt) < 0.4);
-  assert.ok(show.finishSpeedFactor(1) > 2);
-  assert.equal(show.finishDistance(0, 80), 0);
-  assert.ok(show.finishDistance(1, 80) > show.finishDistance(0.9, 80));
-  assert.equal(show.finishZoom(holdAt), 0);
-  assert.equal(show.finishZoom(1), 1);
-  assert.ok(show.passWindow().start > 1);
-  assert.equal(show.passWindow().end, seconds);
+test('the finish clip brakes smoothly and the pass-by is centered on the camera', () => {
+  const points = [
+    { time: 0, speed: 100, distance: 0 },
+    { time: 0.85, speed: 85, distance: 78.625 },
+    { time: 1.9, speed: 45, distance: 146.875 },
+    { time: 2.65, speed: 18, distance: 170.5 },
+  ];
+  const run = { points, apex: { time: 1.325 }, end: points.at(-1) };
+  assert.equal(show.finishDistance(run, -1), 0);
+  for (const point of points) {
+    assert.ok(Math.abs(show.finishDistance(run, point.time) - point.distance) < 1e-9);
+  }
+  assert.ok(Math.abs(show.finishDistance(run, 0.425) - 40.90625) < 1e-9);
+  assert.equal(show.finishDistance(run, 4), run.end.distance);
+  const pass = show.passWindow(run);
+  assert.equal(pass.end, run.end.time);
+  assert.ok(Math.abs((pass.start + pass.end) / 2 - run.apex.time) < 1e-9);
   const curve = show.passCurve(48);
   assert.ok(curve[0].ratio > curve[24].ratio && curve[24].ratio > curve[48].ratio);
   assert.ok(curve[0].pan < 0 && curve[48].pan > 0);

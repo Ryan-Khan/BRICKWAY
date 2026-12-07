@@ -147,7 +147,8 @@ describe('DRS and slipstream', () => {
 
 describe('tyres and pit stops', () => {
   test('wear accumulates per lap and clamps at 1', () => {
-    near(F.applyLapWear(0, 'medium'), 0.077);
+    near(F.applyLapWear(0, 'medium'), 3 / (20 * 1.9));
+    near(F.applyLapWear(0.2, 'medium'), 0.2 + F.tyreWearRate('medium'));
     near(F.applyLapWear(0.9, 'soft'), 1);
   });
   test('softs wear faster than mediums, mediums faster than hards', () => {
