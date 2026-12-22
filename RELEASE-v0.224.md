@@ -1,14 +1,14 @@
-# BRICKWAY v0.248 — The Open World Expansion
+# BRICKWAY v0.224 — The Open World Expansion
 
 **THE FLIGHT ENDS. THE GETAWAY BEGINS.**
 
 [The Aviation Expansion](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.223) connected three airports and put you in the cockpit of a passenger aircraft. The Open World Expansion gives you a reason to leave the runway. Step out of your car, walk into a bank, escape through the city and take a six-star pursuit into the sky.
 
-![The getaway seen in the rear-view mirror](https://raw.githubusercontent.com/Ryan-Khan/BRICKWAY/v0.248/getaway/images/Getaway-Preview.jpg)
+![The getaway seen in the rear-view mirror](https://raw.githubusercontent.com/Ryan-Khan/BRICKWAY/v0.224/getaway/images/Getaway-Preview.jpg)
 
 ## WHAT CHANGED SINCE v0.223
 
-| Feature | v0.223 · The Aviation Expansion | v0.248 · The Open World Expansion |
+| Feature | v0.223 · The Aviation Expansion | v0.224 · The Open World Expansion |
 | --- | --- | --- |
 | City | Metro lines, skyscrapers and waterfronts | Walkable interiors, furnished homes, shops and playable arcades |
 | Pursuits | Five-star road chases | Bank getaways, helicopter missiles and six-star fighter interceptions |
@@ -51,8 +51,8 @@
 
 ## DOWNLOAD & PLAY
 
-1. Download [BRICKWAY-v0.248.html](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-v0.248.html).
+1. Download [BRICKWAY-v0.224.html](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224.html).
 2. Open it in a WebGL 2 browser with hardware acceleration enabled. The game runs offline.
 3. Drive with **WASD**, hold **Shift** to boost and press **G** to get out.
 
-[Download the editable project, tests and screenshots](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-v0.248-Final-GitHub-Repo.zip)
+[Download the editable project, tests and screenshots](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224-Final-GitHub-Repo.zip)

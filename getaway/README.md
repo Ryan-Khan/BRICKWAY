@@ -1,6 +1,6 @@
-# BRICKWAY v0.248 | The Open World Expansion
+# BRICKWAY v0.224 | The Open World Expansion
 
-[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-v0.248.html) · [Editable source and tests](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-v0.248-Final-GitHub-Repo.zip) · [Release notes](../RELEASE-v0.248.md)
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224.html) · [Editable source and tests](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224-Final-GitHub-Repo.zip) · [Release notes](../RELEASE-v0.224.md)
 
 Open `index.html` in a WebGL 2 browser. Press **G** to get out of your car. Inside the military base this starts the fighter escape. Double-tap **A** or **D** to roll once airborne.
 
