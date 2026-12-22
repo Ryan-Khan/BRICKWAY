@@ -2,13 +2,13 @@
 
 **[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
 
-## Skyline Getaway · v0.248
+## BRICKWAY v0.248 | The Open World Expansion
 
-[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-Getaway.html) · [Screenshots and controls](getaway/) · [Release notes](RELEASE-v0.248.md)
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.248/BRICKWAY-v0.248.html) · [Screenshots and controls](getaway/) · [Release notes](RELEASE-v0.248.md)
 
-Explore the city on foot, race away from a bank heist or fly the Comet F-8. Leave your car inside the military base to start a chase across the airfield. Once airborne, double-tap **A** or **D** to roll past incoming missiles.
+[v0.223](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.223) connected three airports. In v0.248, you can explore furnished homes on foot, rob a bank and take a six-star chase into the sky in the Comet F-8. Leave your car inside the military base to start a chase across the airfield. Once airborne, double-tap **A** or **D** to roll past incoming missiles.
 
-[![Skyline Getaway gameplay](getaway/images/Getaway-Preview.jpg)](getaway/)
+[![Open World Expansion gameplay](getaway/images/Getaway-Preview.jpg)](getaway/)
 
 ## Original browser edition
 
