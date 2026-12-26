@@ -46,12 +46,13 @@
 - **Known quirks noted for next polish:**
   - `Tigger Ka LiMac` caption sits slightly clipped at the bottom edge of the upper-right widget box on the open Home screen.
   - Because this build boots straight onto the closed **Tigger 95** cover screen, replay the full 110.5s opening via **P → The 19th → Replay how we met**.
-  - Release includes the standalone offline HTML only (matching your uploaded `BRICKWAY-Phone.html`; editable source archive remains on [v0.225](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.225)).
+  - Includes both the standalone phone-preview HTML (`BRICKWAY-v0.226.html`) and the exact editable working-tree archive **`BRICKWAY-v0.226-Source-Handoff.zip`** (`23,789,179` B, `511` files, SHA-256 `d934e2744cd2ef829123e2a303489a6965b0875bbcffad92d5ed38436a1a679a`), including `HANDOFF.md`, `ROADMAP.md`, `BRICKWAY-Offline.html` (full 110.5s opening), `Tigger.rgb565`, `voiceAnalysis.py`, `voiceTracks.js`, and all tests.
 
 ## DOWNLOAD & PLAY
 
 1. Download [BRICKWAY-v0.226.html](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226.html) (`11,212,243` bytes).
 2. Open it in a WebGL 2 browser with hardware acceleration enabled.
 3. Tap **`▲ FLIP OPEN`** (or press `P`), drive with **WASD**, exit with **G**, switch leads with **B**, and open **Director Mode** with **`F6`**.
+4. **Resume development in any AI:** download [BRICKWAY-v0.226-Source-Handoff.zip](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226-Source-Handoff.zip) and read [tigger-95/HANDOFF.md](https://github.com/Ryan-Khan/BRICKWAY/blob/main/tigger-95/HANDOFF.md).
 
 [See all screenshots and controls](https://github.com/Ryan-Khan/BRICKWAY/tree/main/tigger-95)
