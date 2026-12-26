@@ -4,7 +4,7 @@
 
 ## BRICKWAY v0.226 | Tigger 95
 
-[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226.html) · [Screenshots and controls](tigger-95/) · [Release notes](RELEASE-v0.226.md) · [Upcoming roadmap (v0.227–v0.240)](ROADMAP.md)
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226.html) · [Screenshots and controls](tigger-95/) · [Release notes](RELEASE-v0.226.md) · [Upcoming roadmap (v0.227–v0.240)](ROADMAP.md) · [Resume handoff & source ZIP](tigger-95/HANDOFF.md)
 
 [v0.225](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.225) brought the 110.5-second voiced Midtown opening, curbside reunions, and Triple Crown arcade rivalry. **v0.226 | Tigger 95** adds the clamshell flip-phone redesign with **`Tigger ka fone`** / **`Eliza ka fone`** editions, live clock & **`Tigger Ka LiMac`** widgets, **Messages** with live pin sharing, **T9 Speed Dial** (`19` / `11` / `77`), **BRICKWAY Motors** roadside repair, custom wallpapers & ringtones, **Director Mode (`F6`)** + **BRICKGRAM** / **BRICKWAY LIVE** TV feeds, and persistent companion routines.
 
