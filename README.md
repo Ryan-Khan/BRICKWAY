@@ -2,13 +2,17 @@
 
 **[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
 
-## BRICKWAY v0.224 | The Open World Expansion
+## BRICKWAY v0.225 | The Long Way
 
-[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224.html) · [Screenshots and controls](getaway/) · [Release notes](RELEASE-v0.224.md)
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.225/BRICKWAY-v0.225.html) · [Screenshots and controls](the-long-way/) · [Release notes](RELEASE-v0.225.md)
 
-[v0.223](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.223) connected three airports. In v0.224, you can explore furnished homes on foot, rob a bank and take a six-star chase into the sky in the Comet F-8. Leave your car inside the military base to start a chase across the airfield. Once airborne, double-tap **A** or **D** to roll past incoming missiles.
+[v0.224](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.224) expanded the open world with walkable interiors, bank heists, and air combat. **v0.225 | The Long Way** adds a 110.5-second voiced Midtown cold open with a live workshop window, Emette and Eliza with **223 embedded offline voice clips** and audio-clock lip-sync, voiced curbside pickup reunions, 3D flip-phone portraits, and the **Triple Crown** Pixel Arcade rivalry.
 
-[![Open World Expansion gameplay](getaway/images/Getaway-Preview.jpg)](getaway/)
+[![The Long Way gameplay](the-long-way/images/The-Long-Way-Preview.jpg)](the-long-way/)
+
+## Previous expansion: v0.224 | The Open World Expansion
+
+[Download v0.224](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.224/BRICKWAY-v0.224.html) · [Screenshots and controls](getaway/) · [Release notes](RELEASE-v0.224.md)
 
 ## Original browser edition
 
