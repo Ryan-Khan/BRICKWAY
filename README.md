@@ -2,13 +2,17 @@
 
 **[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
 
-## BRICKWAY v0.225 | The Long Way
+## BRICKWAY v0.226 | Tigger 95
 
-[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.225/BRICKWAY-v0.225.html) · [Screenshots and controls](the-long-way/) · [Release notes](RELEASE-v0.225.md)
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226.html) · [Screenshots and controls](tigger-95/) · [Release notes](RELEASE-v0.226.md)
 
-[v0.224](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.224) expanded the open world with walkable interiors, bank heists, and air combat. **v0.225 | The Long Way** adds a 110.5-second voiced Midtown cold open with a live workshop window, Emette and Eliza with **223 embedded offline voice clips** and audio-clock lip-sync, voiced curbside pickup reunions, 3D flip-phone portraits, and the **Triple Crown** Pixel Arcade rivalry.
+[v0.225](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.225) brought the 110.5-second voiced Midtown opening, curbside reunions, and Triple Crown arcade rivalry. **v0.226 | Tigger 95** adds the clamshell flip-phone redesign with **`Tigger ka fone`** / **`Eliza ka fone`** editions, live clock & **`Tigger Ka LiMac`** widgets, **Messages** with live pin sharing, **T9 Speed Dial** (`19` / `11` / `77`), **BRICKWAY Motors** roadside repair, custom wallpapers & ringtones, **Director Mode (`F6`)** + **BRICKGRAM** / **BRICKWAY LIVE** TV feeds, and persistent companion routines.
 
-[![The Long Way gameplay](the-long-way/images/The-Long-Way-Preview.jpg)](the-long-way/)
+[![Tigger 95 flip-phone gameplay](tigger-95/images/Tigger-95-Preview.jpg)](tigger-95/)
+
+## Previous expansion: v0.225 | The Long Way
+
+[Download v0.225](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.225/BRICKWAY-v0.225.html) · [Screenshots and controls](the-long-way/) · [Release notes](RELEASE-v0.225.md)
 
 ## Previous expansion: v0.224 | The Open World Expansion
 
