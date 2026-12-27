@@ -1,5 +1,7 @@
 # BRICKWAY — Scheduled Upcoming Updates (`v0.227` – `v0.240`)
 
+[Gate 19](RELEASE-v0.227.md) shipped as v0.227 and combines work across several areas. The version numbers below are the original planning targets. Issues track the remaining scope.
+
 Recovered from the **14-area BRICKWAY roadmap** planned right after [v0.226 | Tigger 95](https://github.com/Ryan-Khan/BRICKWAY/releases/tag/v0.226), numbered sequentially with zero skipped versions.
 
 Each update has a matching **GitHub Milestone** and **tracking Issue** under [`Issues`](https://github.com/Ryan-Khan/BRICKWAY/issues?q=is%3Aopen+label%3Aroadmap).

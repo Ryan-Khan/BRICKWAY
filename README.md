@@ -2,7 +2,15 @@
 
 **[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
 
-## BRICKWAY v0.226 | Tigger 95
+## BRICKWAY v0.227 | Gate 19
+
+[Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.227/BRICKWAY-v0.227.html) · [Fly BW019 in the Chapter II preview](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.227/BRICKWAY-Chapter-II.html) · [Controls and screenshots](gate-19/) · [Release notes](RELEASE-v0.227.md) · [Editable source](gate-19/HANDOFF.md)
+
+Fly to FUNLUND as a passenger with Emette and Eliza. Gate 19 adds a continuous airport journey, wider roads with traffic signals, four new vehicles, a walk-in Pit Stop and shop menus with 3D items.
+
+[![Flight BW019 to FUNLUND](gate-19/images/departures.png)](gate-19/)
+
+## Previous expansion · v0.226 | Tigger 95
 
 [Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.226/BRICKWAY-v0.226.html) · [Screenshots and controls](tigger-95/) · [Release notes](RELEASE-v0.226.md) · [Upcoming roadmap (v0.227–v0.240)](ROADMAP.md) · [Resume handoff & source ZIP](tigger-95/HANDOFF.md)
 
