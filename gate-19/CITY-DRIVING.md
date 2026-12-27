@@ -26,6 +26,18 @@ The pink No. 19 remains the main car. It has new Club 19 badges, hood vents and 
 
 The main grid has 32-stud roads, up from 28. At signalised four-way intersections the lamps and drivers use the same clock. The amber interval lasts two seconds, followed by two seconds of red for both directions. Traffic already inside the junction continues through. Other junctions retain give-way behaviour. Look for the black BW plates with the blue chequered strip on both ends of street vehicles.
 
+## Meet at the entrance
+
+While exploring on foot, use **Phone → Calls** to ask your companion to **Go explore**. When they call about Pixel Arcade or Bean Street, answer and choose **I’m on my way**. They will be waiting at the venue as soon as you accept. You can also send **Messages → Invite to Pixel Arcade** and choose **Route to Pixel Arcade** when they reply.
+
+Park and step out with **G**. Walk up to your companion at the entrance to start the reunion. If you missed a pickup and they are still upset, they keep their distance. Otherwise you walk in arm in arm. **F** skips the shot. To call off the plan, open **Messages → Cancel meetup**. Stranded companions still need a pickup first.
+
+Enter alone for a practice game with Coach Kai. Practice leaves the rivalry record untouched. To play against Eliza or Emette, enter together.
+
+## Departures
+
+Choose **Phone → Hangars → Passenger terminal → Route to glass doors**. Stop, step out with **G** and approach the glass on foot. The camera follows you inside as the doors open. At the desk you can check in, tag a bag and board BW019 as a passenger, or walk back outside. The crew handles the flight. You can also check in by phone from a stopped car at the airport.
+
 ## Walk into Pit Stop
 
 Choose **Phone → Contacts → Mechanic** for directions. Park, press **G** to step out, then walk through the centre of the entrance. The owner greets you. Choose **Customise my car** to toss over the keys and watch the worker reverse into Bay 02. The shutter and service bay appear in the cinematic and editor. The bay is a staged workshop for your personal car. Your car stays parked outside during the visit.

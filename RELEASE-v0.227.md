@@ -8,10 +8,13 @@ Take the long way to FUNLUND with Emette and Eliza. Flight BW019 takes you from 
 
 ## Catch the flight
 
-Choose **Fly BW019** in the preview or open **Phone → Hangars → Passenger terminal** in the full game. Check in from a stopped car and choose **Board as passenger**. The crew handles takeoff, flight and landing. Switch between cabin and wing views with **C**. Pilot boarding remains available at individual aircraft.
+Choose **Fly BW019** in the preview or open **Phone → Hangars → Passenger terminal** in the full game. Choose **Route to glass doors**, park and approach on foot for the walk-in scene. Check in at the desk or by phone from a stopped car, then choose **Board as passenger**. The crew handles takeoff, flight and landing. Switch between cabin and wing views with **C**. Pilot boarding remains available at individual aircraft.
 
 ## Changes since Tigger 95
 
+- Automatic glass doors and a staffed check-in desk at both airports.
+- Accept an invitation to Pixel Arcade or Bean Street and meet your companion at the door. Walk in arm in arm, or give each other space after a missed pickup.
+- Solo arcade visits pair you with Coach Kai for practice. Only matches played together count towards the rivalry.
 - A 55-second passenger journey with a gate announcement, seating, takeoff, a return route to Midtown and a baggage carousel.
 - Chapter II story scenes, police cases, apartment furnishing and more ways to interact with city vehicles.
 - Wider streets, working signals, 42 mainland traffic vehicles, BW plates and four additions to the test-drive menu. Try the box truck, tipper, pickup or estate.

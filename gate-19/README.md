@@ -8,7 +8,9 @@ Open the downloaded HTML in a browser with WebGL 2. For a quick flight, open the
 
 ## Travel as a passenger
 
-Open the main game and press **P → Hangars → Passenger terminal**. Follow the route to check-in, stop your car, check in, and choose **Board as passenger**. You can tag a suitcase before you board. The crew flies the plane while you ride in the cabin.
+Open the main game and press **P → Hangars → Passenger terminal**. Choose **Route to glass doors**, park and get out with **G**. Walk towards the entrance and the camera will follow you through the sliding doors. At the desk, check in and choose **Board as passenger**. You can tag a suitcase before you board. The crew flies the plane while you ride in the cabin.
+
+![The passenger check-in desk](images/check-in.png)
 
 ![Emette and Eliza in row three](images/cabin.png)
 
@@ -27,6 +29,12 @@ Select **Test drive** in the preview to compare 13 vehicles. In the city, follow
 Walk up to a shop counter to order. Try an iced matcha with a club sandwich at Bean Street, or pick up a box of pastries at Sunrise Bakery. Check receipts in BrickBank.
 
 ![Bean Street menu](images/menu.png)
+
+## Meet at Pixel Arcade
+
+![Eliza takes Emette’s arm outside Pixel Arcade](images/reunion.png)
+
+Choose **I’m on my way** when your companion calls, or invite them to Pixel Arcade in Messages and accept the route. Park and walk up to them at the door. You’ll walk in together. If they’re upset after a missed pickup, they leave a little space. Solo players can practice with Coach Kai without affecting the rivalry standings.
 
 ## Continue playing
 
