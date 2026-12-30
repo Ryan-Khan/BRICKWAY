@@ -1,3 +1,23 @@
+<!-- rk-archival-hero -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/banner-light.svg" />
+    <img alt="BRICKWAY — 3D Browser Open-World Driving & Adventure Game" src="assets/readme/banner-light.svg" width="100%" />
+  </picture>
+</p>
+<p align="center">
+  <a href="https://brickway.embarko.app/"><img src="https://img.shields.io/badge/Play-Live%20on%20Embarko-9b4b22.svg?style=flat-square" alt="Play Live" /></a> <img src="https://img.shields.io/badge/Engine-Three.js%20%2B%20HTML5-254032.svg?style=flat-square" alt="Three.js" /> <a href="https://github.com/Ryan-Khan/BRICKWAY/releases"><img src="https://img.shields.io/github/v/release/Ryan-Khan/BRICKWAY?style=flat-square&color=1b2d24" alt="Releases" /></a>
+</p>
+<p align="center">
+  <a href="https://ryan-khan.github.io/"><strong>Portfolio &amp; Live Trials</strong></a> &middot; <a href="https://github.com/Ryan-Khan"><strong>@Ryan-Khan</strong></a> &middot; <a href="https://brickway.embarko.app/"><strong>Play Live Trial ▶</strong></a>
+</p>
+<p align="center">
+  <img src="assets/readme/preview.webp" alt="BRICKWAY Midtown Evening Rain 3D Gameplay" width="92%" style="border-radius:10px;" />
+</p>
+
+---
+
 # BRICKWAY
 
 **[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
