@@ -2,12 +2,12 @@
 
 [Play live on Embarko](https://brickway.embarko.app/) · [Download Player Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16.html) · [Download Dev Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16-dev.html) · [Release notes](../RELEASE-v0.230.md) · [Back to main README](../README.md)
 
-Pass 16 brings the complete **The Second Plate** story, custom SVG logo, mobile landscape install flow, 723 embedded voiced MP3 clips, playable date/curb/eating outings, roaming street bikes, mad-driver road rage, FUNLUND ride cutscenes, and a rebuilt **Harbour PD · Block B** jail with 15 orange-jumpsuit inmates, 6 officers, upper mezzanine cells, painted basketball court, volumetric searchlight, rotating alarm beacons, and dedicated cutscenes for every jail action.
+Pass 16 brings the complete **The Second Plate** story, custom Monocraft pixel-grid SVG logo, mobile landscape install flow, 723 embedded voiced MP3 clips, playable date/curb/eating outings, roaming street bikes, mad-driver road rage, FUNLUND ride cutscenes, and a rebuilt **Harbour PD · Block B** jail with 15 orange-jumpsuit inmates, 6 officers, upper mezzanine cells, painted basketball court, volumetric searchlight, rotating alarm beacons, and dedicated cutscenes for every jail action.
 
 ## Bundle & Audio Verification
 
-- **Player Edition:** `BRICKWAY-pass16.html` (`20,634,021 B`, `337,499 B` under 20 MiB)
-- **Developer Edition:** `BRICKWAY-pass16-dev.html` (`20,650,236 B`)
+- **Player Edition:** `BRICKWAY-pass16.html` (`20,642,730 B`, `328,790 B` under 20 MiB)
+- **Developer Edition:** `BRICKWAY-pass16-dev.html` (`20,658,945 B`)
 - **Audio Bank:** `723` embedded MP3 clips (`verify16.cjs` passed on both builds, `722` takes analyzed by `voiceAnalysis.py`)
   - 51 new studio voice clips covering post-escape, curb, drive-query, beach date, and 26 driver crash/hijack/reply lines.
   - Repaired and ear-verified shifted clips across `shopBooks`, `shopSurfClub`, `shopPiston`, and `shopMarket` (`-13,920 B`).
