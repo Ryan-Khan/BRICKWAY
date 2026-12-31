@@ -20,9 +20,33 @@
 
 # BRICKWAY
 
-**[Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest)** · [Play on Embarko](https://brickway.embarko.app/) · [Browse previous releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
+**[Play live on Embarko](https://brickway.embarko.app/)** · [Download the latest release](https://github.com/Ryan-Khan/BRICKWAY/releases/latest) · [Browse all releases](https://github.com/Ryan-Khan/BRICKWAY/releases)
 
-## BRICKWAY v0.227 | Gate 19
+## BRICKWAY v0.230 | Pass 16 · The Second Plate
+
+[Play live on Embarko](https://brickway.embarko.app/) · [Download Player Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16.html) · [Download Dev Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16-dev.html) · [Screenshots and gallery](pass-16/) · [Release notes](RELEASE-v0.230.md)
+
+The Second Plate brings a custom inline SVG logo, Android/iOS install flow, 723 verified embedded MP3 voice clips (51 new lines plus repaired `shopBooks`, `shopSurfClub`, `shopPiston`, and `shopMarket` audio), date and outing cutscenes, roaming street bikes, mad-driver road rage, FUNLUND ride cutscenes, and a rebuilt Harbour PD · Block B jail with 15 orange-jumpsuit inmates, 6 officers, upper mezzanine cells, painted basketball court, volumetric searchlight, rotating beacons, and cutscenes for every jail action.
+
+[![BRICKWAY Pass 16 The Second Plate](pass-16/images/brand-entry1.jpg)](pass-16/)
+
+## Previous build · v0.229 | Pass 15 · Race & Vehicle Polish
+
+[Download offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.229/BRICKWAY-pass15.html) · [Screenshots and gallery](pass-15/) · [Release notes](RELEASE-v0.229.md)
+
+Rebuilt F1 cars, MotoGP bikes, race crews, vehicle lineup, B1 tuning bays, closed ringed wheels, and sector-culled grandstands while cutting bundle weight over 230 KB.
+
+[![BRICKWAY Pass 15 MotoGP Grid](pass-15/images/moto-grid-1280.jpg)](pass-15/)
+
+## Previous build · v0.228 | Pass 14 · Alder House & Living City
+
+[Download offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.228/BRICKWAY-pass14.html) · [Screenshots and gallery](pass-14/) · [Release notes](RELEASE-v0.228.md)
+
+Full Alder House exterior and interior rebuild, refined Car 19 chase and cockpit framing, and 16/16 routes under 16.67 ms p95.
+
+[![BRICKWAY Pass 14 Alder House](pass-14/images/ext-eve-1280.jpg)](pass-14/)
+
+## Previous expansion · v0.227 | Gate 19
 
 [Download the offline game](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.227/BRICKWAY-v0.227.html) · [Fly BW019 in the Chapter II preview](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.227/BRICKWAY-Chapter-II.html) · [Controls and screenshots](gate-19/) · [Release notes](RELEASE-v0.227.md) · [Editable source](gate-19/HANDOFF.md)
 
