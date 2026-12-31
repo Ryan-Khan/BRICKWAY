@@ -26,7 +26,7 @@
 
 [Play live on Embarko](https://brickway.embarko.app/) · [Download Player Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16.html) · [Download Dev Edition](https://github.com/Ryan-Khan/BRICKWAY/releases/download/v0.230/BRICKWAY-pass16-dev.html) · [Screenshots and gallery](pass-16/) · [Release notes](RELEASE-v0.230.md)
 
-The Second Plate brings a custom inline SVG logo, Android/iOS install flow, 723 verified embedded MP3 voice clips (51 new lines plus repaired `shopBooks`, `shopSurfClub`, `shopPiston`, and `shopMarket` audio), date and outing cutscenes, roaming street bikes, mad-driver road rage, FUNLUND ride cutscenes, and a rebuilt Harbour PD · Block B jail with 15 orange-jumpsuit inmates, 6 officers, upper mezzanine cells, painted basketball court, volumetric searchlight, rotating beacons, and cutscenes for every jail action.
+The Second Plate brings a warm heist-gold Monocraft pixel-grid SVG logo, MacBook Air M4 Retina sharpness (`6.2 MP` / `2×` DPR), desktop PC + mobile fullscreen, returning-player `CONTINUE` UX, Grand Prix F1 & MotoGP launch fixes, stairless lift-only Alder House & B1 with a B1 Eliza-call teleport fix, a 5-act overnight Master Chef cutscene, 723 verified embedded MP3 voice clips, date and outing cutscenes, roaming street bikes, mad-driver road rage, FUNLUND ride cutscenes, and a rebuilt Harbour PD · Block B jail with 15 orange-jumpsuit inmates, 6 officers, upper mezzanine cells, volumetric searchlight, rotating beacons, and cutscenes for every jail action.
 
 [![BRICKWAY Pass 16 The Second Plate](pass-16/images/brand-entry1.jpg)](pass-16/)
 

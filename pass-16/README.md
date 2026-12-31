@@ -6,8 +6,8 @@ Pass 16 brings the complete **The Second Plate** story, custom Monocraft pixel-g
 
 ## Bundle & Audio Verification
 
-- **Player Edition:** `BRICKWAY-pass16.html` (`20,642,730 B`, `328,790 B` under 20 MiB)
-- **Developer Edition:** `BRICKWAY-pass16-dev.html` (`20,658,945 B`)
+- **Player Edition:** `BRICKWAY-pass16.html` (`20,657,968 B`, `313,552 B` under 20 MiB)
+- **Developer Edition:** `BRICKWAY-pass16-dev.html` (`20,674,187 B`)
 - **Audio Bank:** `723` embedded MP3 clips (`verify16.cjs` passed on both builds, `722` takes analyzed by `voiceAnalysis.py`)
   - 51 new studio voice clips covering post-escape, curb, drive-query, beach date, and 26 driver crash/hijack/reply lines.
   - Repaired and ear-verified shifted clips across `shopBooks`, `shopSurfClub`, `shopPiston`, and `shopMarket` (`-13,920 B`).
@@ -25,7 +25,41 @@ Pass 16 brings the complete **The Second Plate** story, custom Monocraft pixel-g
 - Smooth helmet-lift animation, extended bike chase with rolling choices, curb arrival + blocked till during first date + seated dining cutscenes.
 - Mad drivers reacting to crashes and locked car doors, roaming NPC street bikes with unique plates, and FUNLUND ride cutscenes.
 
+## Alder House, Desktop Fullscreen, Retina & Race Fixes
+
+- Removed both Alder House and B1 staircases, extended the upper gallery slab, added the `01 · 02 · B1` upper-floor elevator, relocated the framed art and console to the open ground-floor west gallery wall, and fixed the B1 elevator + Eliza-call teleport bug.
+- Built the 5-act **The Late Shift** overnight Master Chef cutscene triggered on entering Alder House (and replayable from the bed): moonlit sleep side by side, tuck-in, elevator descent, chopping/sear-toss/sunrise plating montage, and morning tasting payoff restoring 100 HP.
+- Remade the Monocraft pixel-grid logo, favicon, and mobile app icons in warm heist gold and molten amber-crimson; enabled `#screen16` fullscreen toggle on desktop PC; raised Retina caps (`6.2 MP` / `2×` DPR / `16×` anisotropy) for MacBook Air M4 sharpness; promoted `CONTINUE` for returning saves; and fixed the Grand Prix F1 and MotoGP launch ReferenceError.
+
 ## Gallery
+
+### Gold Branding, Fullscreen & Returning Save
+
+| Warm Gold Monocraft Title | Returning Save (`CONTINUE` Hero) |
+| --- | --- |
+| ![Gold Title](images/brand-entry1.jpg) | ![Returning M4](images/returning-m4.jpg) |
+
+| Monocraft Wordmark Crop | PC Fullscreen HUD |
+| --- | --- |
+| ![Wordmark](images/monocraft-logo.png) | ![PC Fullscreen](images/pc-hud-1280.jpg) |
+
+### Alder House Lift Redesign & Master Chef Cutscene
+
+| Moonlit Sleep (Act 1) | Prep & Chop (Act 4A) |
+| --- | --- |
+| ![Act 1 Bed](images/house-act1-bed.jpg) | ![Act 4A Chop](images/house-act4a-chop.jpg) |
+
+| Sizzle & Pan Toss (Act 4B) | Sunrise Plating (Act 4C) |
+| --- | --- |
+| ![Act 4B Toss](images/house-act4b-toss.jpg) | ![Act 4C Plate](images/house-act4c-plate.jpg) |
+
+| First Taste & Love (Act 5B) | Ground Gallery (No Stairs) |
+| --- | --- |
+| ![Act 5B Love](images/house-act5b-love.jpg) | ![Ground West](images/alder-ground-nostair.jpg) |
+
+| Upper Elevator (`01 · 02 · B1`) | B1 Garage Lift (No Stairs) |
+| --- | --- |
+| ![Upper Lift](images/alder-upper-lift.jpg) | ![B1 Lift](images/b1-no-stairs.jpg) |
 
 ### Branding & Outings
 
