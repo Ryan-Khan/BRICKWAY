@@ -1,0 +1,7 @@
+[[workload]]
+name = "integrity"
+run = ["node", "-e", "const fs=require('fs'),vm=require('vm');JSON.parse(fs.readFileSync('manifest.webmanifest','utf8'));for(const f of ['sw.js','competitive-regression.js','f1core.test.js','presentation.test.js'])new vm.Script(fs.readFileSync(f,'utf8'),{filename:f});const h=fs.statSync('index.html').size;if(h<100000)throw Error('index.html too small');console.log('ok',h)"]
+
+[proof]
+runs = 7
+min_gain = "3%"
